@@ -23,6 +23,15 @@ export const friendsPageConfig: FriendsPageConfig = {
 // 友链配置
 export const friendsConfig: FriendLink[] = [
 	{
+		title: "精弘网络 RSS 看板",
+		imgurl: "/assets/images/friends/zjutjh.webp",
+		desc: "浙工大精弘网络技术团队",
+		siteurl: "https://zjutjh.github.io/",
+		tags: ["精弘网路", "Blog"],
+		weight: 20, // 权重，数字越大排序越靠前
+		enabled: true, // 是否启用
+	},
+	{
 		title: "Yumene",
 		imgurl: "/assets/images/friends/yumene.webp",
 		desc: "Per Aspera Ad Astra",
